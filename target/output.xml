@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="12.435" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="Login functionality check for orangehrm page" name="Login with orange hrm page using valid credentials" time="12.103">
+<system-out><![CDATA[
+Given user having an existing account.......................................passed
+When user enter the username................................................passed
+And user enter the password.................................................passed
+And user click the login button.............................................passed
+Then user on the login page.................................................passed
+]]></system-out>
+</testcase>
+</testsuite>
